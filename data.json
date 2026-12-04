@@ -1,6 +1,6 @@
 {
-  "generated_at_art": "2026-11-24T18:23:28-03:00",
-  "as_of": "2026-11-20",
+  "generated_at_art": "2026-12-03T22:21:09-03:00",
+  "as_of": "2026-12-02",
   "timezone": "America/Buenos_Aires",
   "notional_ars": 100000000,
   "methodology": {
@@ -19,18 +19,17 @@
     "min_coverage": 0.95,
     "max_abs_return_per_calendar_day": 0.02,
     "acceptable_as_of": [
-      "2026-11-20",
-      "2026-11-24"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "coverage": {
       "premium": {
-        "start": "2026-01-04",
-        "end": "2026-11-20",
-        "business_days": 214,
-        "present": 208,
-        "ratio": 0.9719626168224299,
+        "start": "2026-01-16",
+        "end": "2026-12-02",
+        "business_days": 212,
+        "present": 207,
+        "ratio": 0.9764150943396226,
         "missing": [
-          "2026-01-08",
           "2026-03-05",
           "2026-08-04",
           "2026-08-20",
@@ -39,18 +38,18 @@
         ]
       },
       "balanz_lecaps": {
-        "start": "2026-01-04",
-        "end": "2026-11-20",
-        "business_days": 214,
-        "present": 214,
+        "start": "2026-01-16",
+        "end": "2026-12-02",
+        "business_days": 212,
+        "present": 212,
         "ratio": 1.0,
         "missing": []
       },
       "ahorro_plus": {
-        "start": "2026-01-04",
-        "end": "2026-11-20",
-        "business_days": 214,
-        "present": 214,
+        "start": "2026-01-16",
+        "end": "2026-12-02",
+        "business_days": 212,
+        "present": 212,
         "ratio": 1.0,
         "missing": []
       }
@@ -136,55 +135,54 @@
       "composition_note": "Money market (base). 0% Lecaps. Cartera 02/10: plazo fijo 62,34%, liquidez remunerada 28,17%, caución 9,39%, otros 0,12%.",
       "meets_70pct_lecaps": false,
       "metrics": {
-        "n_obs": 208,
-        "first_date": "2026-01-05",
-        "last_date": "2026-11-20",
-        "last_vcp": 87474.65,
+        "n_obs": 207,
+        "first_date": "2026-01-16",
+        "last_date": "2026-12-02",
+        "last_vcp": 87968.607,
         "last_step": {
-          "date": "2026-11-20",
-          "prev_date": "2026-11-19",
+          "date": "2026-12-02",
+          "prev_date": "2026-12-01",
           "calendar_days": 1,
-          "return": 0.0004651509630466677
+          "return": 0.000478274174147586
         },
-        "last_tna": 0.18499745518756794,
-        "last_tea": 0.18499745518756794,
+        "last_tna": 0.19068448672791227,
+        "last_tea": 0.19068448672791227,
         "mtd": {
-          "start": "2026-10-30",
-          "end": "2026-11-20",
-          "calendar_days": 21,
-          "return": 0.010155746372625618,
-          "tna": 0.1919924541467508,
-          "tea": 0.1919924541467508
+          "start": "2026-11-30",
+          "end": "2026-12-02",
+          "calendar_days": 2,
+          "return": 0.0009510266288139668,
+          "tna": 0.18943675605400512,
+          "tea": 0.18943675605400512
         },
         "ytd": {
-          "start": "2026-01-05",
-          "end": "2026-11-20",
-          "calendar_days": 319,
-          "return": 0.17482910348395464,
-          "tna": 0.20244464244320493,
-          "tea": 0.20244464244320493
+          "start": "2026-01-16",
+          "end": "2026-12-02",
+          "calendar_days": 320,
+          "return": 0.17305856133883935,
+          "tna": 0.19968650987776004,
+          "tea": 0.19968650987776004
         },
         "rolling_30d": {
-          "start": "2026-10-21",
-          "end": "2026-11-20",
+          "start": "2026-11-02",
+          "end": "2026-12-02",
           "calendar_days": 30,
-          "return": 0.014452459575487797,
-          "tna": 0.19074566720231867,
-          "tea": 0.19074566720231867
+          "return": 0.014408051240998532,
+          "tna": 0.1901116263213125,
+          "tea": 0.1901116263213125
         },
         "negative_obs": 0,
         "negative_obs_note": "Observaciones con retorno < 0 entre fechas con VCP publicado.",
         "max_drawdown": {
           "max_drawdown": 0.0,
-          "peak_date": "2026-01-05",
-          "trough_date": "2026-01-05"
+          "peak_date": "2026-01-16",
+          "trough_date": "2026-01-16"
         },
         "coverage": {
-          "business_days": 214,
-          "present": 208,
-          "ratio": 0.9719626168224299,
+          "business_days": 212,
+          "present": 207,
+          "ratio": 0.9764150943396226,
           "missing_business_days": [
-            "2026-01-08",
             "2026-03-05",
             "2026-08-04",
             "2026-08-20",
@@ -193,40 +191,8 @@
           ]
         }
       },
-      "dollar_yield_per_100m_per_calendar_day_last_step": 46515.09630466677,
+      "dollar_yield_per_100m_per_calendar_day_last_step": 47827.4174147586,
       "series": [
-        {
-          "date": "2026-01-05",
-          "vcp": 74457.34
-        },
-        {
-          "date": "2026-01-06",
-          "vcp": 74501.281
-        },
-        {
-          "date": "2026-01-07",
-          "vcp": 74549.536
-        },
-        {
-          "date": "2026-01-09",
-          "vcp": 74649.116
-        },
-        {
-          "date": "2026-01-12",
-          "vcp": 74785.693
-        },
-        {
-          "date": "2026-01-13",
-          "vcp": 74832.216
-        },
-        {
-          "date": "2026-01-14",
-          "vcp": 74887.831
-        },
-        {
-          "date": "2026-01-15",
-          "vcp": 74940.107
-        },
         {
           "date": "2026-01-16",
           "vcp": 74990.806
@@ -1026,6 +992,34 @@
         {
           "date": "2026-11-20",
           "vcp": 87474.65
+        },
+        {
+          "date": "2026-11-24",
+          "vcp": 87638.17
+        },
+        {
+          "date": "2026-11-25",
+          "vcp": 87679.195
+        },
+        {
+          "date": "2026-11-26",
+          "vcp": 87720.251
+        },
+        {
+          "date": "2026-11-27",
+          "vcp": 87761.356
+        },
+        {
+          "date": "2026-11-30",
+          "vcp": 87885.026
+        },
+        {
+          "date": "2026-12-01",
+          "vcp": 87926.554
+        },
+        {
+          "date": "2026-12-02",
+          "vcp": 87968.607
         }
       ]
     },
@@ -1054,94 +1048,58 @@
       "composition_note": "≈62,5% Letras/Lecaps; resto plazo fijo, bonos soberanos (Boncer/TAMAR) y cuotapartes. No es 100% Lecaps.",
       "meets_70pct_lecaps": false,
       "metrics": {
-        "n_obs": 214,
-        "first_date": "2026-01-05",
-        "last_date": "2026-11-20",
-        "last_vcp": 2211.675,
+        "n_obs": 212,
+        "first_date": "2026-01-16",
+        "last_date": "2026-12-02",
+        "last_vcp": 2227.897,
         "last_step": {
-          "date": "2026-11-20",
-          "prev_date": "2026-11-19",
+          "date": "2026-12-02",
+          "prev_date": "2026-12-01",
           "calendar_days": 1,
-          "return": -0.0014253902779081118
+          "return": -3.94975729191005e-05
         },
-        "last_tna": -0.4058589894215032,
-        "last_tea": -0.4058589894215032,
+        "last_tna": -0.014313472970903796,
+        "last_tea": -0.014313472970903796,
         "mtd": {
-          "start": "2026-10-30",
-          "end": "2026-11-20",
-          "calendar_days": 21,
-          "return": 0.009677344249677367,
-          "tna": 0.18221855049853963,
-          "tea": 0.18221855049853963
+          "start": "2026-11-30",
+          "end": "2026-12-02",
+          "calendar_days": 2,
+          "return": 3.321628334029825e-05,
+          "tna": 0.00608028135549632,
+          "tea": 0.00608028135549632
         },
         "ytd": {
-          "start": "2026-01-05",
-          "end": "2026-11-20",
-          "calendar_days": 319,
-          "return": 0.24529637285102734,
-          "tna": 0.2853195388713008,
-          "tea": 0.2853195388713008
+          "start": "2026-01-16",
+          "end": "2026-12-02",
+          "calendar_days": 320,
+          "return": 0.2536347522718958,
+          "tna": 0.29412528563871954,
+          "tea": 0.29412528563871954
         },
         "rolling_30d": {
-          "start": "2026-10-21",
-          "end": "2026-11-20",
+          "start": "2026-11-02",
+          "end": "2026-12-02",
           "calendar_days": 30,
-          "return": 0.013756478429528318,
-          "tna": 0.18084433806638045,
-          "tea": 0.18084433806638045
+          "return": 0.01547346816174855,
+          "tna": 0.20540891795233152,
+          "tea": 0.20540891795233152
         },
-        "negative_obs": 21,
+        "negative_obs": 19,
         "negative_obs_note": "Observaciones con retorno < 0 entre fechas con VCP publicado.",
         "max_drawdown": {
-          "max_drawdown": -0.0026692169024962187,
-          "peak_date": "2026-01-12",
-          "trough_date": "2026-01-15"
+          "max_drawdown": -0.001683214438540248,
+          "peak_date": "2026-11-18",
+          "trough_date": "2026-11-20"
         },
         "coverage": {
-          "business_days": 214,
-          "present": 214,
+          "business_days": 212,
+          "present": 212,
           "ratio": 1.0,
           "missing_business_days": []
         }
       },
-      "dollar_yield_per_100m_per_calendar_day_last_step": -142539.02779081117,
+      "dollar_yield_per_100m_per_calendar_day_last_step": -3949.75729191005,
       "series": [
-        {
-          "date": "2026-01-05",
-          "vcp": 1776.023
-        },
-        {
-          "date": "2026-01-06",
-          "vcp": 1774.031
-        },
-        {
-          "date": "2026-01-07",
-          "vcp": 1774.115
-        },
-        {
-          "date": "2026-01-08",
-          "vcp": 1778.347
-        },
-        {
-          "date": "2026-01-09",
-          "vcp": 1779.474
-        },
-        {
-          "date": "2026-01-12",
-          "vcp": 1781.796
-        },
-        {
-          "date": "2026-01-13",
-          "vcp": 1779.196
-        },
-        {
-          "date": "2026-01-14",
-          "vcp": 1779.345
-        },
-        {
-          "date": "2026-01-15",
-          "vcp": 1777.04
-        },
         {
           "date": "2026-01-16",
           "vcp": 1777.15
@@ -1961,6 +1919,34 @@
         {
           "date": "2026-11-20",
           "vcp": 2211.675
+        },
+        {
+          "date": "2026-11-24",
+          "vcp": 2212.048
+        },
+        {
+          "date": "2026-11-25",
+          "vcp": 2213.763
+        },
+        {
+          "date": "2026-11-26",
+          "vcp": 2216.845
+        },
+        {
+          "date": "2026-11-27",
+          "vcp": 2221.301
+        },
+        {
+          "date": "2026-11-30",
+          "vcp": 2227.823
+        },
+        {
+          "date": "2026-12-01",
+          "vcp": 2227.985
+        },
+        {
+          "date": "2026-12-02",
+          "vcp": 2227.897
         }
       ]
     },
@@ -1988,43 +1974,43 @@
       "composition_note": "≈23,9% Lecaps (S13N6+S30N6+S16O6); resto Boncer/Lecer/ON/TAMAR. No es proxy de Lecaps.",
       "meets_70pct_lecaps": false,
       "metrics": {
-        "n_obs": 214,
-        "first_date": "2026-01-05",
-        "last_date": "2026-11-20",
-        "last_vcp": 170696.24,
+        "n_obs": 212,
+        "first_date": "2026-01-16",
+        "last_date": "2026-12-02",
+        "last_vcp": 171566.293,
         "last_step": {
-          "date": "2026-11-20",
-          "prev_date": "2026-11-19",
+          "date": "2026-12-02",
+          "prev_date": "2026-12-01",
           "calendar_days": 1,
-          "return": 0.0005127227783401356
+          "return": 0.00018202108758291757
         },
-        "last_tna": 0.20574285483327337,
-        "last_tea": 0.20574285483327337,
+        "last_tna": 0.0686879180105624,
+        "last_tea": 0.0686879180105624,
         "mtd": {
-          "start": "2026-10-30",
-          "end": "2026-11-20",
-          "calendar_days": 21,
-          "return": 0.011863726281216902,
-          "tna": 0.22751191006968519,
-          "tea": 0.22751191006968519
+          "start": "2026-11-30",
+          "end": "2026-12-02",
+          "calendar_days": 2,
+          "return": -0.00015898031332439722,
+          "tna": -0.028599285705718125,
+          "tea": -0.028599285705718125
         },
         "ytd": {
-          "start": "2026-01-05",
-          "end": "2026-11-20",
-          "calendar_days": 319,
-          "return": 0.26112928628646603,
-          "tna": 0.3040348867674876,
-          "tea": 0.3040348867674876
+          "start": "2026-01-16",
+          "end": "2026-12-02",
+          "calendar_days": 320,
+          "return": 0.262267900413482,
+          "tna": 0.30429543201307263,
+          "tea": 0.30429543201307263
         },
         "rolling_30d": {
-          "start": "2026-10-21",
-          "end": "2026-11-20",
+          "start": "2026-11-02",
+          "end": "2026-12-02",
           "calendar_days": 30,
-          "return": 0.017763664371426735,
-          "tna": 0.23890439276541175,
-          "tea": 0.23890439276541175
+          "return": 0.016788972798229995,
+          "tna": 0.22454590145283237,
+          "tea": 0.22454590145283237
         },
-        "negative_obs": 30,
+        "negative_obs": 27,
         "negative_obs_note": "Observaciones con retorno < 0 entre fechas con VCP publicado.",
         "max_drawdown": {
           "max_drawdown": -0.003692760714100851,
@@ -2032,50 +2018,14 @@
           "trough_date": "2026-08-19"
         },
         "coverage": {
-          "business_days": 214,
-          "present": 214,
+          "business_days": 212,
+          "present": 212,
           "ratio": 1.0,
           "missing_business_days": []
         }
       },
-      "dollar_yield_per_100m_per_calendar_day_last_step": 51272.277834013556,
+      "dollar_yield_per_100m_per_calendar_day_last_step": 18202.108758291757,
       "series": [
-        {
-          "date": "2026-01-05",
-          "vcp": 135351.896
-        },
-        {
-          "date": "2026-01-06",
-          "vcp": 135263.271
-        },
-        {
-          "date": "2026-01-07",
-          "vcp": 135239.369
-        },
-        {
-          "date": "2026-01-08",
-          "vcp": 135484.957
-        },
-        {
-          "date": "2026-01-09",
-          "vcp": 135788.335
-        },
-        {
-          "date": "2026-01-12",
-          "vcp": 135924.875
-        },
-        {
-          "date": "2026-01-13",
-          "vcp": 135879.575
-        },
-        {
-          "date": "2026-01-14",
-          "vcp": 135741.674
-        },
-        {
-          "date": "2026-01-15",
-          "vcp": 135656.643
-        },
         {
           "date": "2026-01-16",
           "vcp": 135919.081
@@ -2895,6 +2845,34 @@
         {
           "date": "2026-11-20",
           "vcp": 170696.24
+        },
+        {
+          "date": "2026-11-24",
+          "vcp": 170617.888
+        },
+        {
+          "date": "2026-11-25",
+          "vcp": 170695.296
+        },
+        {
+          "date": "2026-11-26",
+          "vcp": 170939.575
+        },
+        {
+          "date": "2026-11-27",
+          "vcp": 171385.223
+        },
+        {
+          "date": "2026-11-30",
+          "vcp": 171593.573
+        },
+        {
+          "date": "2026-12-01",
+          "vcp": 171535.07
+        },
+        {
+          "date": "2026-12-02",
+          "vcp": 171566.293
         }
       ]
     }
@@ -2902,80 +2880,80 @@
   "spreads_vs_premium": {
     "balanz_lecaps": {
       "mtd": {
-        "compare_return": 0.009677344249677367,
-        "premium_return": 0.010155746372625618,
-        "spread": -0.0004784021229482516,
-        "spread_bps": -4.784021229482516,
-        "compare_window": "2026-10-30→2026-11-20",
-        "premium_window": "2026-10-30→2026-11-20",
-        "window": "2026-10-30→2026-11-20",
+        "compare_return": 3.321628334029825e-05,
+        "premium_return": 0.0009510266288139668,
+        "spread": -0.0009178103454736686,
+        "spread_bps": -9.178103454736686,
+        "compare_window": "2026-11-30→2026-12-02",
+        "premium_window": "2026-11-30→2026-12-02",
+        "window": "2026-11-30→2026-12-02",
         "windows_equal": true,
-        "calendar_days": 21,
-        "dollar_spread_100m": -47840.212294825156
+        "calendar_days": 2,
+        "dollar_spread_100m": -91781.03454736686
       },
       "ytd": null,
       "rolling_30d": {
-        "compare_return": 0.013756478429528318,
-        "premium_return": 0.014452459575487797,
-        "spread": -0.0006959811459594789,
-        "spread_bps": -6.959811459594789,
-        "compare_window": "2026-10-21→2026-11-20",
-        "premium_window": "2026-10-21→2026-11-20",
-        "window": "2026-10-21→2026-11-20",
+        "compare_return": 0.01547346816174855,
+        "premium_return": 0.014408051240998532,
+        "spread": 0.0010654169207500175,
+        "spread_bps": 10.654169207500175,
+        "compare_window": "2026-11-02→2026-12-02",
+        "premium_window": "2026-11-02→2026-12-02",
+        "window": "2026-11-02→2026-12-02",
         "windows_equal": true,
         "calendar_days": 30,
-        "dollar_spread_100m": -69598.11459594789
+        "dollar_spread_100m": 106541.69207500175
       },
       "last_aligned_step": {
-        "compare_return": -0.0014253902779081118,
-        "premium_return": 0.0004651509630466677,
-        "spread": -0.0018905412409547795,
-        "spread_bps": -18.905412409547793,
-        "compare_window": "2026-11-19→2026-11-20",
-        "premium_window": "2026-11-19→2026-11-20",
-        "window": "2026-11-19→2026-11-20",
+        "compare_return": -3.94975729191005e-05,
+        "premium_return": 0.000478274174147586,
+        "spread": -0.0005177717470666865,
+        "spread_bps": -5.177717470666865,
+        "compare_window": "2026-12-01→2026-12-02",
+        "premium_window": "2026-12-01→2026-12-02",
+        "window": "2026-12-01→2026-12-02",
         "windows_equal": true,
         "calendar_days": 1,
-        "dollar_spread_100m": -189054.12409547795
+        "dollar_spread_100m": -51777.17470666865
       }
     },
     "ahorro_plus": {
       "mtd": {
-        "compare_return": 0.011863726281216902,
-        "premium_return": 0.010155746372625618,
-        "spread": 0.001707979908591284,
-        "spread_bps": 17.07979908591284,
-        "compare_window": "2026-10-30→2026-11-20",
-        "premium_window": "2026-10-30→2026-11-20",
-        "window": "2026-10-30→2026-11-20",
+        "compare_return": -0.00015898031332439722,
+        "premium_return": 0.0009510266288139668,
+        "spread": -0.001110006942138364,
+        "spread_bps": -11.10006942138364,
+        "compare_window": "2026-11-30→2026-12-02",
+        "premium_window": "2026-11-30→2026-12-02",
+        "window": "2026-11-30→2026-12-02",
         "windows_equal": true,
-        "calendar_days": 21,
-        "dollar_spread_100m": 170797.9908591284
+        "calendar_days": 2,
+        "dollar_spread_100m": -111000.69421383641
       },
       "ytd": null,
       "rolling_30d": {
-        "compare_return": 0.017763664371426735,
-        "premium_return": 0.014452459575487797,
-        "spread": 0.003311204795938938,
-        "spread_bps": 33.11204795938938,
-        "compare_window": "2026-10-21→2026-11-20",
-        "premium_window": "2026-10-21→2026-11-20",
-        "window": "2026-10-21→2026-11-20",
+        "compare_return": 0.016788972798229995,
+        "premium_return": 0.014408051240998532,
+        "spread": 0.0023809215572314635,
+        "spread_bps": 23.809215572314635,
+        "compare_window": "2026-11-02→2026-12-02",
+        "premium_window": "2026-11-02→2026-12-02",
+        "window": "2026-11-02→2026-12-02",
         "windows_equal": true,
         "calendar_days": 30,
-        "dollar_spread_100m": 331120.4795938938
+        "dollar_spread_100m": 238092.15572314634
       },
       "last_aligned_step": {
-        "compare_return": 0.0005127227783401356,
-        "premium_return": 0.0004651509630466677,
-        "spread": 4.757181529346788e-05,
-        "spread_bps": 0.4757181529346788,
-        "compare_window": "2026-11-19→2026-11-20",
-        "premium_window": "2026-11-19→2026-11-20",
-        "window": "2026-11-19→2026-11-20",
+        "compare_return": 0.00018202108758291757,
+        "premium_return": 0.000478274174147586,
+        "spread": -0.0002962530865646684,
+        "spread_bps": -2.962530865646684,
+        "compare_window": "2026-12-01→2026-12-02",
+        "premium_window": "2026-12-01→2026-12-02",
+        "window": "2026-12-01→2026-12-02",
         "windows_equal": true,
         "calendar_days": 1,
-        "dollar_spread_100m": 4757.181529346788
+        "dollar_spread_100m": -29625.30865646684
       }
     }
   },
@@ -2994,7 +2972,7 @@
   },
   "warnings": [
     "CAFCI API HTTP 403 — usando solo ArgentinaDatos.",
-    "premium: faltan 6 días hábiles entre 04/01/2026 y 20/11/2026 (cobertura 97.2%): 08/01/2026, 05/03/2026, 04/08/2026, 20/08/2026, 26/10/2026, 18/11/2026"
+    "premium: faltan 5 días hábiles entre 16/01/2026 y 02/12/2026 (cobertura 97.6%): 05/03/2026, 04/08/2026, 20/08/2026, 26/10/2026, 18/11/2026"
   ],
   "api_calls": 4
 }
